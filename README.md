@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Cindy 👋
 
-<!--
-**cindyhuang1013/cindyhuang1013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💡 Data Science @ University of Michigan  
+📊 Interested in AI, ML, and FinTech  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Experience in machine learning & data analytics
+- Passionate about building real-world AI systems
+
+---
+
+## 🛠 Tech Stack
+Python | SQL | PyTorch | GCP | Docker  
+
+---
+
+## 🔗 Connect
+[LinkedIn](your-link) | [Portfolio](your-link)
