@@ -10,14 +10,14 @@ If you're interested in data science, AI, or building real-world ML systems, fee
 
 
 
-
+---
 
 ## 🚀 About Me
 📍 Data Science @ University of Michigan  
 - Interested in AI, ML, and FinTech  
 - Passionate about building real-world AI systems
 
----
+
 
 ## 🛠 Tech Stack
 **Languages** 
@@ -29,5 +29,5 @@ PyTorch | Scikit-learn | TensorFlow| LangChain | OpenAI API | MLflow | MLops
 **Databases & Web Development**  
 MySQL | MongoDB | Flask | FastAPI | Docker | GCP | AWS
 
----
+
 
